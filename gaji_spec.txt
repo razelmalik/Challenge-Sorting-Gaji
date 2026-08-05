@@ -1,0 +1,27 @@
+CHALLENGE: URUTKAN GAJI KARYAWAN
+
+Konteks:
+Perusahaan punya 10 karyawan, campuran dari berbagai posisi (Karyawan
+biasa, OB, Dosen, Manager, CEO). Tiap posisi punya cara hitung gaji
+sendiri-sendiri, tapi semuanya "nyambung" ke gaji pokok yang sama.
+
+HR mau lihat daftar karyawan diurutkan dari GAJI TERTINGGI ke gaji
+TERENDAH, buat keperluan laporan.
+
+Tugas Kalian:
+Lengkapi fungsi urutkan_gaji() di gaji_skeleton.py, supaya mengembalikan
+daftar karyawan tersebut sudah terurut dari gaji tertinggi ke terendah.
+
+Ambil nilai gaji tiap karyawan lewat method hitung_gaji() masing-masing
+object -- JANGAN cek tipe object-nya satu-satu (jangan pakai isinstance
+atau sejenisnya). Cukup panggil hitung_gaji(), gak peduli itu object
+Karyawan, OB, Dosen, Manager, atau CEO.
+
+ATURAN:
+- DILARANG pakai sorted() atau .sort() bawaan Python.
+- Urutkan sendiri secara manual (pakai loop & perbandingan sendiri).
+- Kalau ada 2 karyawan gajinya sama persis, urutan di antara mereka
+  bebas (gak masalah siapa duluan).
+
+Cara cek jawaban kalian benar atau belum:
+python test_gaji.py
